@@ -1,0 +1,273 @@
+<svg class="dark " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1031.4 666" width="1031.4" height="666" id="mfbb0dd__root" data-diagram-type="ascii">
+  <style data-mercat-style="universal">.mercat text{font-family:'Google Sans',Roboto,Arial,sans-serif;fill:var(--m-text);dominant-baseline:central}.mercat .m-edge .m-path{fill:none;stroke:var(--m-line);stroke-width:1.5px}.mercat .m-note .m-label{fill:var(--m-note-text)}.mercat .t-label{font-size:13px;font-weight:500}</style>
+  <style data-mercat-style="theme-light">#mfbb0dd__root{--m-text:#1f1f1f;--m-line:#545454;--m-note-text:#1f1f1f}</style>
+  <style data-mercat-style="theme-dark">#mfbb0dd__root.dark{--m-text:#e3e3e3;--m-line:#bfbfbf;--m-note-text:#e3e3e3}</style>
+  <style data-mercat-style="type">#mfbb0dd__root .bus-line{fill:none;stroke:var(--m-line);stroke-width:1.5px;stroke-linecap:round;stroke-linejoin:round}#mfbb0dd__root .annotation-text{fill:var(--m-text);font-size:13px;font-weight:500;white-space:pre}</style>
+  <style data-mercat-style="diagram">#mfbb0dd__root text{font-family:Google Sans Mono, Roboto Mono, monospace}</style>
+  <g class="mercat mercat-ascii">
+    <g class="m-edge" id="mfbb0dd__edge__pt__a1__0" data-role="connector">
+      <line x1="19.25" y1="47" x2="36.25" y2="47" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mfbb0dd__edge__pt__a3__0" data-role="connector">
+      <line x1="19.25" y1="69" x2="36.25" y2="69" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mfbb0dd__edge__pt__a5__0" data-role="connector">
+      <line x1="19.25" y1="91" x2="36.25" y2="91" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mfbb0dd__edge__pt__a6__0" data-role="connector">
+      <line x1="53.25" y1="113" x2="70.25" y2="113" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mfbb0dd__edge__pt__a7__0" data-role="connector">
+      <line x1="87.25" y1="135" x2="104.25" y2="135" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mfbb0dd__edge__pt__a9__0" data-role="connector">
+      <line x1="19.25" y1="157" x2="36.25" y2="157" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mfbb0dd__edge__pt__a10__0" data-role="connector">
+      <line x1="53.25" y1="179" x2="70.25" y2="179" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mfbb0dd__edge__a10__a11__0" data-role="connector">
+      <line x1="138.25" y1="179" x2="146.75" y2="179" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mfbb0dd__edge__pt__a12__0" data-role="connector">
+      <line x1="53.25" y1="201" x2="70.25" y2="201" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mfbb0dd__edge__pt__a14__0" data-role="connector">
+      <line x1="53.25" y1="223" x2="70.25" y2="223" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mfbb0dd__edge__pt__a16__0" data-role="connector">
+      <line x1="19.25" y1="245" x2="36.25" y2="245" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mfbb0dd__edge__pt__a17__0" data-role="connector">
+      <line x1="53.25" y1="267" x2="70.25" y2="267" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mfbb0dd__edge__pt__a19__0" data-role="connector">
+      <line x1="53.25" y1="289" x2="70.25" y2="289" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mfbb0dd__edge__pt__a21__0" data-role="connector">
+      <line x1="53.25" y1="311" x2="70.25" y2="311" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mfbb0dd__edge__pt__a22__0" data-role="connector">
+      <line x1="87.25" y1="333" x2="104.25" y2="333" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mfbb0dd__edge__pt__a24__0" data-role="connector">
+      <line x1="87.25" y1="355" x2="104.25" y2="355" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mfbb0dd__edge__pt__a25__0" data-role="connector">
+      <line x1="121.25" y1="377" x2="138.25" y2="377" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mfbb0dd__edge__a26__a27__0" data-role="connector">
+      <line x1="554.75" y1="377" x2="563.25" y2="377" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mfbb0dd__edge__pt__a28__0" data-role="connector">
+      <line x1="121.25" y1="399" x2="138.25" y2="399" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mfbb0dd__edge__a29__a30__0" data-role="connector">
+      <line x1="869.25" y1="399" x2="877.75" y2="399" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mfbb0dd__edge__pt__a31__0" data-role="connector">
+      <line x1="87.25" y1="421" x2="104.25" y2="421" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mfbb0dd__edge__pt__a32__0" data-role="connector">
+      <line x1="121.25" y1="443" x2="138.25" y2="443" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mfbb0dd__edge__a33__a34__0" data-role="connector">
+      <line x1="741.75" y1="443" x2="750.25" y2="443" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mfbb0dd__edge__pt__a35__0" data-role="connector">
+      <line x1="19.25" y1="465" x2="36.25" y2="465" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mfbb0dd__edge__pt__a36__0" data-role="connector">
+      <line x1="53.25" y1="487" x2="70.25" y2="487" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mfbb0dd__edge__pt__a38__0" data-role="connector">
+      <line x1="53.25" y1="509" x2="70.25" y2="509" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mfbb0dd__edge__pt__a39__0" data-role="connector">
+      <line x1="87.25" y1="531" x2="104.25" y2="531" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mfbb0dd__edge__pt__a41__0" data-role="connector">
+      <line x1="19.25" y1="553" x2="36.25" y2="553" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mfbb0dd__edge__pt__a42__0" data-role="connector">
+      <line x1="53.25" y1="575" x2="70.25" y2="575" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mfbb0dd__edge__pt__a44__0" data-role="connector">
+      <line x1="53.25" y1="597" x2="70.25" y2="597" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mfbb0dd__edge__pt__a46__0" data-role="connector">
+      <line x1="19.25" y1="619" x2="36.25" y2="619" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mfbb0dd__edge__pt__a47__0" data-role="connector">
+      <line x1="53.25" y1="641" x2="70.25" y2="641" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mfbb0dd__edge__pt__pt__0" data-role="connector">
+      <line x1="19.25" y1="47" x2="19.25" y2="619" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mfbb0dd__edge__pt__pt__1" data-role="connector">
+      <line x1="53.25" y1="179" x2="53.25" y2="223" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mfbb0dd__edge__pt__pt__2" data-role="connector">
+      <line x1="53.25" y1="267" x2="53.25" y2="311" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mfbb0dd__edge__pt__pt__3" data-role="connector">
+      <line x1="53.25" y1="487" x2="53.25" y2="509" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mfbb0dd__edge__pt__pt__4" data-role="connector">
+      <line x1="53.25" y1="575" x2="53.25" y2="597" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mfbb0dd__edge__pt__pt__5" data-role="connector">
+      <line x1="87.25" y1="333" x2="87.25" y2="421" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mfbb0dd__edge__pt__pt__6" data-role="connector">
+      <line x1="121.25" y1="377" x2="121.25" y2="399" class="m-path bus-line"/>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a0" data-role="annotation">
+      <text x="15" y="25" class="m-label t-label annotation-text" text-anchor="start">bkhn-trinity-protocol/</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a1" data-role="annotation">
+      <text x="49" y="47" class="m-label t-label annotation-text" text-anchor="start">README.md</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a2" data-role="annotation">
+      <text x="525" y="47" class="m-label t-label annotation-text" text-anchor="start"># Architecture overview &amp; quickstart commands</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a3" data-role="annotation">
+      <text x="49" y="69" class="m-label t-label annotation-text" text-anchor="start">pyproject.toml</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a4" data-role="annotation">
+      <text x="525" y="69" class="m-label t-label annotation-text" text-anchor="start"># Python build metadata &amp; pytest configuration</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a5" data-role="annotation">
+      <text x="49" y="91" class="m-label t-label annotation-text" text-anchor="start">.github/</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a6" data-role="annotation">
+      <text x="83" y="113" class="m-label t-label annotation-text" text-anchor="start">workflows/</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a7" data-role="annotation">
+      <text x="117" y="135" class="m-label t-label annotation-text" text-anchor="start">ci.yml</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a8" data-role="annotation">
+      <text x="525" y="135" class="m-label t-label annotation-text" text-anchor="start"># GitHub Actions CI (Python tests + Rust cargo check)</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a9" data-role="annotation">
+      <text x="49" y="157" class="m-label t-label annotation-text" text-anchor="start">python_server/</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a10" data-role="annotation">
+      <text x="83" y="179" class="m-label t-label annotation-text" text-anchor="start">__init</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a11" data-role="annotation">
+      <text x="151" y="179" class="m-label t-label annotation-text" text-anchor="start">.py</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a12" data-role="annotation">
+      <text x="83" y="201" class="m-label t-label annotation-text" text-anchor="start">bkhn_cipher.py</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a13" data-role="annotation">
+      <text x="525" y="201" class="m-label t-label annotation-text" text-anchor="start"># ZJBACHDKEFLGMNST cipher, sensor entropy, &amp; HMAC emoji framing</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a14" data-role="annotation">
+      <text x="83" y="223" class="m-label t-label annotation-text" text-anchor="start">bkhn_server.py</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a15" data-role="annotation">
+      <text x="525" y="223" class="m-label t-label annotation-text" text-anchor="start"># Multi-threaded TCP server with ReplayGuard &amp; RST framing</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a16" data-role="annotation">
+      <text x="49" y="245" class="m-label t-label annotation-text" text-anchor="start">android_kotlin/</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a17" data-role="annotation">
+      <text x="83" y="267" class="m-label t-label annotation-text" text-anchor="start">build.gradle.kts</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a18" data-role="annotation">
+      <text x="525" y="267" class="m-label t-label annotation-text" text-anchor="start"># Android library &amp; CMake NDK build script</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a19" data-role="annotation">
+      <text x="83" y="289" class="m-label t-label annotation-text" text-anchor="start">consumer-rules.pro</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a20" data-role="annotation">
+      <text x="525" y="289" class="m-label t-label annotation-text" text-anchor="start"># R8 / ProGuard keep rules (including NativeBridge JNI)</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a21" data-role="annotation">
+      <text x="83" y="311" class="m-label t-label annotation-text" text-anchor="start">src/main/</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a22" data-role="annotation">
+      <text x="117" y="333" class="m-label t-label annotation-text" text-anchor="start">AndroidManifest.xml</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a23" data-role="annotation">
+      <text x="525" y="333" class="m-label t-label annotation-text" text-anchor="start"># Permissions &amp; optional hardware sensor features</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a24" data-role="annotation">
+      <text x="117" y="355" class="m-label t-label annotation-text" text-anchor="start">cpp/</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a25" data-role="annotation">
+      <text x="151" y="377" class="m-label t-label annotation-text" text-anchor="start">CMakeLists.txt</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a26" data-role="annotation">
+      <text x="525" y="377" class="m-label t-label annotation-text" text-anchor="start"># C</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a27" data-role="annotation">
+      <text x="567.5" y="377" class="m-label t-label annotation-text" text-anchor="start">17 NDK build config linking libandroid &amp; liblog</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a28" data-role="annotation">
+      <text x="151" y="399" class="m-label t-label annotation-text" text-anchor="start">bkhn_sensor_jni.cpp</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a29" data-role="annotation">
+      <text x="525" y="399" class="m-label t-label annotation-text" text-anchor="start"># Native ASensorManager burst poller &amp; C</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a30" data-role="annotation">
+      <text x="890.5" y="399" class="m-label t-label annotation-text" text-anchor="start">encoder</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a31" data-role="annotation">
+      <text x="117" y="421" class="m-label t-label annotation-text" text-anchor="start">java/com/bkhn/trinity/</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a32" data-role="annotation">
+      <text x="151" y="443" class="m-label t-label annotation-text" text-anchor="start">BkhnTrinityClient.kt</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a33" data-role="annotation">
+      <text x="525" y="443" class="m-label t-label annotation-text" text-anchor="start"># Unified Kotlin + Rust/C</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a34" data-role="annotation">
+      <text x="763" y="443" class="m-label t-label annotation-text" text-anchor="start">NDK JNI client</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a35" data-role="annotation">
+      <text x="49" y="465" class="m-label t-label annotation-text" text-anchor="start">android_native_rust/</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a36" data-role="annotation">
+      <text x="83" y="487" class="m-label t-label annotation-text" text-anchor="start">Cargo.toml</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a37" data-role="annotation">
+      <text x="525" y="487" class="m-label t-label annotation-text" text-anchor="start"># Rust cdylib crate (jni, ndk, sha2, hmac, getrandom)</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a38" data-role="annotation">
+      <text x="83" y="509" class="m-label t-label annotation-text" text-anchor="start">src/</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a39" data-role="annotation">
+      <text x="117" y="531" class="m-label t-label annotation-text" text-anchor="start">lib.rs</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a40" data-role="annotation">
+      <text x="525" y="531" class="m-label t-label annotation-text" text-anchor="start"># Native Rust ASensorManager poller &amp; HMAC frame signer</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a41" data-role="annotation">
+      <text x="49" y="553" class="m-label t-label annotation-text" text-anchor="start">tools/</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a42" data-role="annotation">
+      <text x="83" y="575" class="m-label t-label annotation-text" text-anchor="start">bkhn3h.lua</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a43" data-role="annotation">
+      <text x="525" y="575" class="m-label t-label annotation-text" text-anchor="start"># Wireshark Lua dissector for TCP port 9333</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a44" data-role="annotation">
+      <text x="83" y="597" class="m-label t-label annotation-text" text-anchor="start">bkhn_sniffer.py</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a45" data-role="annotation">
+      <text x="525" y="597" class="m-label t-label annotation-text" text-anchor="start"># Live CLI wire dissector &amp; UTF-8 hex byte dumper</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a46" data-role="annotation">
+      <text x="49" y="619" class="m-label t-label annotation-text" text-anchor="start">tests/</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a47" data-role="annotation">
+      <text x="83" y="641" class="m-label t-label annotation-text" text-anchor="start">test_bkhn_protocol.py</text>
+    </g>
+    <g class="m-node m-note" id="mfbb0dd__note__a48" data-role="annotation">
+      <text x="525" y="641" class="m-label t-label annotation-text" text-anchor="start"># Unit, sniffer, &amp; live TCP socket integration tests</text>
+    </g>
+  </g>
+</svg>
