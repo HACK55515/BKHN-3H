@@ -1,4 +1,4 @@
-# BKHN-Trinity Handshake Protocol (`BKHN-3H`) v2.0
+# BKHN-Trinity Handshake Protocol (`BKHN-3H`) v3.0
 
 A cross-platform cryptographic handshake protocol combining the **BACH-KLEF (`ZJBACHDKEFLGMNST`)** hexadecimal translation cipher, **Android hardware sensor entropy** (Kotlin + C++ & Rust NDK JNI bridges), **3-headed UTF-8 Unicode/Emoji framing**, and **Wireshark / CLI packet inspection tooling**.
 
