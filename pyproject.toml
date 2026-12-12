@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bkhn-trinity-protocol"
+version = "2.0.0"
+description = "Cross-platform BKHN-3H Unicode/Emoji cryptographic handshake protocol with NDK JNI bridges & Wireshark dissector"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.pytest.ini_options]
+pythonpath = ["python_server", "tools"]
+testpaths = ["tests"]
